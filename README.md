@@ -22,8 +22,8 @@ smart_automation/
 
 ```bash
 # Clone & enter repo
-git clone https://github.com/your-username/smart-automation-assistant.git
-cd smart-automation-assistant
+git clone https://github.com/maracaramidaru/automation-jobs.git
+cd automation-jobs
 
 # Setup virtual environment
 python -m venv venv
